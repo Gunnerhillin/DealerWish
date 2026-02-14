@@ -1,0 +1,22 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "functions": {
+    "src/app/api/upload/vauto/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/upload-desk-log/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/cron/match-wishes/route.ts": {
+      "maxDuration": 60
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/match-wishes",
+      "schedule": "0 */6 * * *"
+    }
+  ]
+}
